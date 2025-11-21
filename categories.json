@@ -1,0 +1,379 @@
+{
+  "Fruits & Vegetables": {
+    "Fresh Vegetables": [
+      "Potato, Onion & Tomato",
+      "Cucumber & Capsicum",
+      "Leafy Vegetables",
+      "Root Vegetables",
+      "Beans, Brinjals & Okra",
+      "Cabbage & Cauliflower",
+      "Gourd, Pumpkin, Drumstick",
+      "Specialty"
+    ],
+    "Herbs & Seasonings": [
+      "Fresh Herbs",
+      "Dried Herbs",
+      "Spice Mixes",
+      "Seasoning Blends"
+    ],
+    "Fresh Fruits": [
+      "Apples & Pomegranate",
+      "Banana, Sapota & Papaya",
+      "Citrus Fruits",
+      "Grapes, Berries & Cherry",
+      "Mangoes",
+      "Melons",
+      "Stone Fruits"
+    ],
+    "Organic Fruits & Vegetables": [
+      "Organic Vegetables",
+      "Organic Fruits",
+      "Organic Herbs"
+    ],
+    "Cuts & Sprouts": [
+      "Cut Vegetables",
+      "Sprouts",
+      "Salad Mixes"
+    ],
+    "Exotic Fruits & Veggies": [
+      "Exotic Fruits",
+      "Exotic Vegetables",
+      "Imported Fruits"
+    ],
+    "Flower Bouquets, Bunches": [
+      "Fresh Flowers",
+      "Bouquets",
+      "Decorative Plants"
+    ]
+  },
+  "Foodgrains, Oil & Masala": {
+    "Rice & Rice Products": [
+      "Basmati Rice",
+      "Regular Rice",
+      "Brown Rice",
+      "Rice Products"
+    ],
+    "Atta, Flours & Sooji": [
+      "Wheat Flour",
+      "Other Flours",
+      "Sooji & Rava",
+      "Besan"
+    ],
+    "Dals & Pulses": [
+      "Toor Dal",
+      "Moong Dal",
+      "Chana Dal",
+      "Urad Dal",
+      "Other Pulses"
+    ],
+    "Edible Oils": [
+      "Sunflower Oil",
+      "Mustard Oil",
+      "Olive Oil",
+      "Coconut Oil",
+      "Other Oils"
+    ],
+    "Masalas & Spices": [
+      "Whole Spices",
+      "Powdered Spices",
+      "Garam Masala",
+      "Curry Powders"
+    ],
+    "Salt, Sugar & Jaggery": [
+      "Salt",
+      "Sugar",
+      "Jaggery",
+      "Sweeteners"
+    ]
+  },
+  "Bakery, Cakes & Dairy": {
+    "Breads & Buns": [
+      "White Bread",
+      "Brown Bread",
+      "Multigrain Bread",
+      "Buns & Rolls"
+    ],
+    "Cakes & Pastries": [
+      "Fresh Cakes",
+      "Pastries",
+      "Cupcakes",
+      "Cookies"
+    ],
+    "Dairy Products": [
+      "Milk",
+      "Curd & Yogurt",
+      "Butter",
+      "Cheese",
+      "Paneer"
+    ],
+    "Ice Creams & Desserts": [
+      "Ice Creams",
+      "Frozen Desserts",
+      "Gulab Jamun",
+      "Rasgulla"
+    ],
+    "Biscuits & Cookies": [
+      "Sweet Biscuits",
+      "Salty Biscuits",
+      "Cookies",
+      "Cream Biscuits"
+    ]
+  },
+  "Beverages": {
+    "Tea": [
+      "Green Tea",
+      "Black Tea",
+      "Herbal Tea",
+      "Tea Bags"
+    ],
+    "Coffee": [
+      "Instant Coffee",
+      "Coffee Beans",
+      "Coffee Powder",
+      "Cold Coffee"
+    ],
+    "Soft Drinks": [
+      "Cola",
+      "Fruit Drinks",
+      "Energy Drinks",
+      "Soda"
+    ],
+    "Juices": [
+      "Fruit Juices",
+      "Vegetable Juices",
+      "Fresh Juices",
+      "Concentrates"
+    ],
+    "Health Drinks": [
+      "Protein Drinks",
+      "Energy Drinks",
+      "Health Supplements"
+    ],
+    "Water": [
+      "Mineral Water",
+      "Sparkling Water",
+      "Flavored Water"
+    ]
+  },
+  "Snacks & Branded Foods": {
+    "Namkeen & Snacks": [
+      "Chips",
+      "Namkeen",
+      "Mixtures",
+      "Bhujia"
+    ],
+    "Chocolates & Sweets": [
+      "Chocolates",
+      "Candies",
+      "Indian Sweets",
+      "Toffees"
+    ],
+    "Biscuits": [
+      "Glucose Biscuits",
+      "Cream Biscuits",
+      "Cookies",
+      "Crackers"
+    ],
+    "Ready to Eat": [
+      "Instant Noodles",
+      "Ready Meals",
+      "Soups",
+      "Breakfast Cereals"
+    ],
+    "Breakfast Cereals": [
+      "Cornflakes",
+      "Muesli",
+      "Oats",
+      "Granola"
+    ]
+  },
+  "Beauty & Hygiene": {
+    "Hair Care": [
+      "Shampoo",
+      "Conditioner",
+      "Hair Oil",
+      "Hair Styling"
+    ],
+    "Skin Care": [
+      "Face Wash",
+      "Moisturizers",
+      "Creams & Lotions",
+      "Face Packs"
+    ],
+    "Oral Care": [
+      "Toothpaste",
+      "Toothbrush",
+      "Mouthwash",
+      "Dental Floss"
+    ],
+    "Bath & Body": [
+      "Soaps",
+      "Body Wash",
+      "Body Lotion",
+      "Deodorants"
+    ],
+    "Men's Grooming": [
+      "Shaving Products",
+      "Face Care",
+      "Hair Care"
+    ],
+    "Women's Hygiene": [
+      "Sanitary Napkins",
+      "Tampons",
+      "Intimate Care"
+    ]
+  },
+  "Cleaning & Household": {
+    "Laundry": [
+      "Detergents",
+      "Fabric Softeners",
+      "Stain Removers",
+      "Bleach"
+    ],
+    "Dishwashing": [
+      "Dish Soap",
+      "Dishwasher Detergents",
+      "Scrubbers",
+      "Sponges"
+    ],
+    "Floor & Surface Cleaners": [
+      "Floor Cleaners",
+      "Glass Cleaners",
+      "Multi-Purpose Cleaners",
+      "Disinfectants"
+    ],
+    "Bathroom Cleaners": [
+      "Toilet Cleaners",
+      "Bathroom Cleaners",
+      "Drain Cleaners"
+    ],
+    "Kitchen Cleaners": [
+      "Kitchen Cleaners",
+      "Oven Cleaners",
+      "Dishwashing Accessories"
+    ],
+    "Pest Control": [
+      "Mosquito Repellents",
+      "Insecticides",
+      "Rodent Control"
+    ]
+  },
+  "Kitchen, Garden & Pets": {
+    "Kitchen Accessories": [
+      "Utensils",
+      "Storage Containers",
+      "Kitchen Tools",
+      "Cookware"
+    ],
+    "Garden Supplies": [
+      "Seeds",
+      "Fertilizers",
+      "Garden Tools",
+      "Planters"
+    ],
+    "Pet Food": [
+      "Dog Food",
+      "Cat Food",
+      "Bird Food",
+      "Fish Food"
+    ],
+    "Pet Care": [
+      "Pet Grooming",
+      "Pet Accessories",
+      "Pet Toys",
+      "Pet Health"
+    ],
+    "Home Decor": [
+      "Candles",
+      "Home Fragrances",
+      "Decorative Items"
+    ]
+  },
+  "Eggs, Meat & Fish": {
+    "Eggs": [
+      "Farm Fresh Eggs",
+      "Organic Eggs",
+      "Free Range Eggs"
+    ],
+    "Chicken": [
+      "Fresh Chicken",
+      "Frozen Chicken",
+      "Chicken Cuts"
+    ],
+    "Mutton & Lamb": [
+      "Fresh Mutton",
+      "Frozen Mutton",
+      "Mutton Cuts"
+    ],
+    "Fish & Seafood": [
+      "Fresh Fish",
+      "Frozen Fish",
+      "Prawns & Shrimp",
+      "Other Seafood"
+    ],
+    "Ready to Cook": [
+      "Marinated Chicken",
+      "Ready to Fry",
+      "Kebabs"
+    ]
+  },
+  "Gourmet & World Food": {
+    "International Cuisine": [
+      "Italian",
+      "Chinese",
+      "Mexican",
+      "Continental"
+    ],
+    "Sauces & Condiments": [
+      "Pasta Sauces",
+      "Dips & Spreads",
+      "Pickles",
+      "Chutneys"
+    ],
+    "Cheese & Dairy": [
+      "Imported Cheese",
+      "Specialty Cheese",
+      "Dairy Products"
+    ],
+    "Olives & Capers": [
+      "Olives",
+      "Capers",
+      "Pickled Items"
+    ],
+    "Pasta & Noodles": [
+      "Pasta",
+      "Noodles",
+      "Pasta Sauces"
+    ]
+  },
+  "Baby Care": {
+    "Baby Food": [
+      "Infant Formula",
+      "Baby Cereals",
+      "Baby Snacks",
+      "Ready to Eat"
+    ],
+    "Diapers & Wipes": [
+      "Diapers",
+      "Baby Wipes",
+      "Changing Mats"
+    ],
+    "Baby Care": [
+      "Baby Soaps",
+      "Baby Shampoo",
+      "Baby Lotion",
+      "Baby Oil"
+    ],
+    "Baby Accessories": [
+      "Feeding Bottles",
+      "Pacifiers",
+      "Baby Toys",
+      "Baby Clothes"
+    ],
+    "Maternity Care": [
+      "Pregnancy Supplements",
+      "Maternity Care Products"
+    ]
+  }
+}
+
